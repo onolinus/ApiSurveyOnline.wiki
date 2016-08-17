@@ -6,7 +6,9 @@ This endpoint to list of respondents.
 - include: string, values separated by `,`, available values [`approved_by`]
 
 ##Path Routing:
-admin/correspondent
+`admin/correspondent`
+`admin/correspondent?page=2`
+`admin/correspondent?page=2&include=approved_by`
 
 ##Response sample:
 ### Success
