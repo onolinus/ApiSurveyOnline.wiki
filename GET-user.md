@@ -3,10 +3,13 @@ This endpoint to get list of respondents.
 
 ##GET query
 - page: integer, optional, default value 1
+- filter : string, optional, available values 'correspondent', 'guest', 'validator', 'admin'
 
 ##Path Routing:
 * user
 * user?page=2
+* user?filter=validator
+* user?page=2&filter=validator
 
 ##Response sample:
 ### Success
@@ -66,7 +69,9 @@ This endpoint to get list of respondents.
   "error": {
     "code": "GEN-NOT-FOUND",
     "http_code": 404,
-    "message": "tidak ada data user"
+    "message": [
+      "tidak ada data user"
+    ]
   }
 }
 ```
