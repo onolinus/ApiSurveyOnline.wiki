@@ -37,7 +37,9 @@ This endpoint to get data of a user.
   "error": {
     "code": "GEN-NOT-FOUND",
     "http_code": 404,
-    "message": "data user tidak ditemukan"
+    "message": [
+      "data user tidak ditemukan"
+    ]
   }
 }
 ```
