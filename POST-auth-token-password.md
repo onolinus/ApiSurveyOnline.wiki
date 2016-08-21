@@ -39,11 +39,13 @@ auth/token/password
 ### Error : Invalid Client ID or Secret Code
 ```json
 {
-  "error": {
-    "code": "GEN-WRONG-ARGS",
-    "http_code": 400,
-    "message": "invalid api client or secret code value"
-  }
+    "error": {
+        "code": "GEN-WRONG-ARGS",
+        "http_code": 400,
+        "message": [
+            "invalid api client or secret code value"
+        ]
+    }
 }
 ```
 
@@ -66,7 +68,9 @@ auth/token/password
   "error": {
     "code": "GEN-NOT-FOUND",
     "http_code": 404,
-    "message": "Tolong cek username atau password Anda"
+    "message": [
+      "Tolong cek username atau password Anda"
+    ]
   }
 }
 ```
