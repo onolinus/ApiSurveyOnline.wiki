@@ -89,7 +89,9 @@ This endpoint to get list of respondents.
   "error": {
     "code": "GEN-NOT-FOUND",
     "http_code": 404,
-    "message": "tidak ada data respondent"
+    "message": [
+      "tidak ada data respondent"
+    ]
   }
 }
 ```
