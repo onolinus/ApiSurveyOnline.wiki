@@ -64,10 +64,12 @@ This endpoint to get detail data of a respondent.
 ### Empty response
 ```json
 {
-  "error": {
-    "code": "GEN-NOT-FOUND",
-    "http_code": 404,
-    "message": "data respondent tidak ditemukan"
-  }
+    "error": {
+        "code": "GEN-NOT-FOUND",
+        "http_code": 404,
+        "message": [
+            "data respondent tidak ditemukan"
+        ]
+    }
 }
 ```
