@@ -1,6 +1,17 @@
 #Description:
 This endpoint to update data of a user.
 
+##PUT Data
+- type: string, optional
+- email: string, optional
+- password: string, optional
+
+##Validation
+This endpoint will validate the:
+- type: must be one of these option ('admin','correspondent','validator','guest')
+- email: a valid email address
+- password: min length 5 characters
+
 ##Segment
 - {user_id} : integer 
 
