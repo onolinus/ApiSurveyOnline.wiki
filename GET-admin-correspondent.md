@@ -1,6 +1,9 @@
 #Description:
 This endpoint to get list of respondents.
 
+### PRIVILEGE
+`admin`
+
 ##GET query
 - page: integer, optional, default value 1
 - include: string, values separated by `,`, available values [`approved_by`]
