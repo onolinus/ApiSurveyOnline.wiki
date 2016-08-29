@@ -1,6 +1,9 @@
 #Description:
 This endpoint to store a new user.
 
+### PRIVILEGE
+`admin`
+
 ##POST Data
 - type: string, required
 - email: string, required
