@@ -1,6 +1,9 @@
 #Description:
 This endpoint to get data of a user.
 
+### PRIVILEGE
+`admin`
+
 ##Segment
 - {user_id} : integer 
 
