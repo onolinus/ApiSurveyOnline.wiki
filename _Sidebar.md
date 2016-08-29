@@ -7,3 +7,4 @@
 * [POST /user/](https://github.com/onolinus/ApiSurveyOnline/wiki/POST-user)
 * [PUT /user/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-user-%7Buser_id%7D)
 * [DELETE /user/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/DELETE-user-%7Buser_id%7D)
+* [GET /validator/survey/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-validator-survey-%7Buser_id%7D)
