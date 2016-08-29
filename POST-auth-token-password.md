@@ -1,6 +1,10 @@
 #Description:
 This endpoint to generate access token.
 
+### PRIVILEGE
+`public`
+
+
 ##POST Data
 - client_id: integer
 - secret_code : string
