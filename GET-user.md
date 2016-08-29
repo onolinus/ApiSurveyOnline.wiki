@@ -1,6 +1,9 @@
 #Description:
 This endpoint to get list of respondents.
 
+### PRIVILEGE
+`admin`
+
 ##GET query
 - page: integer, optional, default value 1
 - filter : string, optional, available values 'correspondent', 'guest', 'validator', 'admin'
