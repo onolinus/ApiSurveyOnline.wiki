@@ -1,6 +1,9 @@
 #Description:
 This endpoint to get detail data of a respondent.
 
+### PRIVILEGE
+`admin`
+
 ##Segment
 - {user_id} : integer, `user_id` of correspondent 
 
