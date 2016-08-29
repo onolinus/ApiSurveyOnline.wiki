@@ -1,6 +1,9 @@
 #Description:
 This endpoint to update data of a user.
 
+### PRIVILEGE
+`admin`
+
 ##PUT Data
 - type: string, optional
 - email: string, optional
