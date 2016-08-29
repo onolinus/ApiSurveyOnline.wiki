@@ -1,6 +1,9 @@
 #Description:
 This endpoint to generate access token using hashed password.
 
+### PRIVILEGE
+`public`
+
 ##POST Data
 - client_id: integer
 - secret_code : string
