@@ -2,7 +2,7 @@
 This endpoint to get detail data of a respondent.
 
 ### PRIVILEGE
-`admin`
+`admin` `validator` `guest`
 
 ##Segment
 - {user_id} : integer, `user_id` of correspondent 
