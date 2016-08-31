@@ -2,7 +2,7 @@
 This endpoint to get list of respondents.
 
 ### PRIVILEGE
-`admin`
+`admin` `validator` `guest`
 
 ##GET query
 - page: integer, optional, default value 1
