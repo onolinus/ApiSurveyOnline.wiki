@@ -2,7 +2,7 @@
 This endpoint to get data of a user.
 
 ### PRIVILEGE
-`admin`
+`admin` `validator` `guest`
 
 ##Segment
 - {user_id} : integer 
