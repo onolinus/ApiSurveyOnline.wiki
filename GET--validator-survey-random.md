@@ -1,5 +1,5 @@
 #Description:
-This endpoint to get a random available survey data to be validated. Condition survey `status` `terkirim` and `validator_id` is `NULL`.
+This endpoint used to get a random available survey data to be validated. Condition survey `status` `terkirim` and `validator_id` is `NULL`.
 
 This endpoint will update the survey `status` to `prosesvalidasi`
 
