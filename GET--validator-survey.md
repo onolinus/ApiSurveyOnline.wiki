@@ -1,5 +1,5 @@
 #Description:
-This endpoint to get list survey data which is handled by validator, for all survey `status`.
+This endpoint used to get list of survey data which is handled by validator, for all survey `status`.
 
 ### PRIVILEGE
 `validator`
