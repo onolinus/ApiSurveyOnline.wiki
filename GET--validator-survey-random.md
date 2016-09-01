@@ -4,7 +4,7 @@ This endpoint used to get a random available survey data to be validated. Condit
 This endpoint will update the survey `status` to `prosesvalidasi`
 
 ### Rules
-This endpoint will always return, the same `survey id` until the validator finish validated that `survey id`. When validator finished the validation, survey status will be updated from `prosesvalidasi` to `diterima` or `ditolak`
+This endpoint will always return, the same `survey id` until the validator finished validated that `survey id`. When validator finished the validation, survey status will be updated from `prosesvalidasi` to `diterima` or `ditolak`
 
 ### PRIVILEGE
 `validator`
