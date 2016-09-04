@@ -1,5 +1,5 @@
 #Description:
-This endpoint used to approve survey specified for selected `answers number`.
+This endpoint used to `approve` survey specified for selected `answers number`.
 
 ### List of availables answers number
 * answers1
