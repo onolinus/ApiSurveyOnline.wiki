@@ -631,4 +631,5 @@ This endpoint to get detail data survey of an respondent.
             "data user tidak ditemukan"
         ]
     }
-}```
+}
+```
