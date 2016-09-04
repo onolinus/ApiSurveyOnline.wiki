@@ -26,7 +26,7 @@ This endpoint used to `reject` survey specified for selected `answers number`.
 * answers18
 
 ### PRIVILEGE
-`admin` `validator`
+`validator`
 
 ##Segment 
 - answers_id: integer
