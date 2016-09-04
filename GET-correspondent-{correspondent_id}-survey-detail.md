@@ -5,10 +5,10 @@ This endpoint to get detail data survey of an respondent.
 `validator`
 
 ##Segment
-- {coresspondent_id} : integer 
+- {correspondent_id} : integer 
 
 ##Path Routing:
-* correspondent/{coresspondent_id}/survey/detail
+* correspondent/{correspondent_id}/survey/detail
 
 ##Method:
 **GET**
