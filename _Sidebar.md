@@ -1,5 +1,8 @@
 * [POST /auth/token/password](https://github.com/onolinus/ApiSurveyOnline/wiki/POST-auth-token-password)
 * [POST /auth/token/passwordhashed](https://github.com/onolinus/ApiSurveyOnline/wiki/POST-auth-token-password-hashed)
+
+***
+
 * [GET /admin/correspondent](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-admin-correspondent)
 * [GET /admin/correspondent/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-admin-correspondent-%7Buser_id%7D)
 * [GET /user](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-user)
@@ -7,4 +10,10 @@
 * [POST /user/](https://github.com/onolinus/ApiSurveyOnline/wiki/POST-user)
 * [PUT /user/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-user-%7Buser_id%7D)
 * [DELETE /user/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/DELETE-user-%7Buser_id%7D)
+
+***
+
 * [GET /correspondent/{coresspondent_id}/survey/detail](https://github.com/onolinus/ApiSurveyOnline/wiki/GET--validator-survey)
+* [GET /survey/{answers_id}/{answers number}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-survey-%7Banswers_id%7D-%7Banswers-number%7D)
+* [PUT /survey/{answers_id}/{answers number}/approve](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-approve)
+* [PUT /survey/{answers_id}/{answers number}/reject](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-reject)
