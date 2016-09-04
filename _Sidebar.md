@@ -1,8 +1,10 @@
+### Authentication
 * [POST /auth/token/password](https://github.com/onolinus/ApiSurveyOnline/wiki/POST-auth-token-password)
 * [POST /auth/token/passwordhashed](https://github.com/onolinus/ApiSurveyOnline/wiki/POST-auth-token-password-hashed)
 
 ***
 
+### User/Respondent Profile
 * [GET /admin/correspondent](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-admin-correspondent)
 * [GET /admin/correspondent/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-admin-correspondent-%7Buser_id%7D)
 * [GET /user](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-user)
@@ -13,6 +15,7 @@
 
 ***
 
+### Validator Survey : approve, reject, comment
 * [GET /correspondent/{coresspondent_id}/survey/detail](https://github.com/onolinus/ApiSurveyOnline/wiki/GET--validator-survey)
 * [GET /survey/{answers_id}/{answers number}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-survey-%7Banswers_id%7D-%7Banswers-number%7D)
 * [PUT /survey/{answers_id}/{answers number}/approve](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-approve)
