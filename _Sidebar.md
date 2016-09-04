@@ -13,6 +13,7 @@
 
 ### Validator Survey : approve, reject, comment
 * [GET /validator/survey](https://github.com/onolinus/ApiSurveyOnline/wiki/GET--validator-survey)
+* [GET /correspondent/{coresspondent_id}/survey/detail](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-correspondent-%7Bcoresspondent_id%7D-survey-detail)
 * [GET /survey/{answers_id}/{answers number}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-survey-%7Banswers_id%7D-%7Banswers-number%7D)
 * [PUT /survey/{answers_id}/{answers number}/approve](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-approve)
 * [PUT /survey/{answers_id}/{answers number}/reject](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-reject)
