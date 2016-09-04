@@ -12,7 +12,7 @@
 * [DELETE /user/{user_id}](https://github.com/onolinus/ApiSurveyOnline/wiki/DELETE-user-%7Buser_id%7D)
 
 ### Validator Survey : approve, reject, comment
-* [GET /correspondent/{coresspondent_id}/survey/detail](https://github.com/onolinus/ApiSurveyOnline/wiki/GET--validator-survey)
+* [GET /validator/survey](https://github.com/onolinus/ApiSurveyOnline/wiki/GET--validator-survey)
 * [GET /survey/{answers_id}/{answers number}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-survey-%7Banswers_id%7D-%7Banswers-number%7D)
 * [PUT /survey/{answers_id}/{answers number}/approve](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-approve)
 * [PUT /survey/{answers_id}/{answers number}/reject](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-reject)
