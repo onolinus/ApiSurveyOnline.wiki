@@ -26,3 +26,4 @@
 ### Report/Stats
 * [GET /stats/lembaga/countuser](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-stats-lembaga-countuser)
 * [GET /stats/answers/sent](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-stats-answers-sent)
+* [GET /stats/total/summary](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-stats-total-summary)
