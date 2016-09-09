@@ -22,3 +22,7 @@
 * [PUT /survey/{answers_id}/{answers number}/approve](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-approve)
 * [PUT /survey/{answers_id}/{answers number}/reject](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-reject)
 * [PUT /survey/{answers_id}/{answers number}/comment](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-%7Banswers-number%7D-comment)
+
+### Report/Stats
+* [GET /stats/lembaga/countuser](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-stats-lembaga-countuser)
+* [GET /stats/answers/sent](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-stats-answers-sent)
