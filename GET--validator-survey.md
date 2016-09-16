@@ -6,6 +6,7 @@ This endpoint used to get list of survey data which is handled by validator, for
 
 ##Path Routing:
 * validator/survey
+* validator/survey?include=correspondent
 
 ##Method:
 **GET**
@@ -113,6 +114,120 @@ This endpoint used to get list of survey data which is handled by validator, for
         "pagination": {
             "total": 3,
             "count": 3,
+            "per_page": 10,
+            "current_page": 1,
+            "total_pages": 1,
+            "links": []
+        }
+    }
+}
+```
+
+### Success : with param include `correspondent`
+```json
+{
+    "data": [
+        {
+            "id": 3,
+            "status": "terkirim",
+            "correspondent": {
+                "id": "68"
+            },
+            "timestamp": {
+                "created": {
+                    "date": "2016-08-22 15:40:40",
+                    "timezone_type": 3,
+                    "timezone": "Asia/Jakarta"
+                },
+                "created_string": "Mon, Aug 22, 2016 3:40 PM",
+                "updated": {
+                    "date": "2016-08-22 15:40:40",
+                    "timezone_type": 3,
+                    "timezone": "Asia/Jakarta"
+                },
+                "updated_string": "Mon, Aug 22, 2016 3:40 PM"
+            },
+            "links": {
+                "self": "http://api.survey.dev/correspondent/68/survey/detail"
+            },
+            "relationships": {
+                "correspondent": {
+                    "user_id": 68,
+                    "name": "Drh. Aulia Evi Susanti, M.Sc",
+                    "nip": "198304022008012016",
+                    "role": "Peneliti Muda / Plh. Kepala Seksi Kerjasama dan Pelayanan Pengkajian",
+                    "telephone_number": "0711 410155",
+                    "handphone_number": "081315265391",
+                    "timestamp": {
+                        "created": {
+                            "date": "2016-08-22 09:55:07",
+                            "timezone_type": 3,
+                            "timezone": "Asia/Jakarta"
+                        },
+                        "created_string": "Mon, Aug 22, 2016 9:55 AM",
+                        "updated": {
+                            "date": "2016-08-24 11:41:32",
+                            "timezone_type": 3,
+                            "timezone": "Asia/Jakarta"
+                        },
+                        "updated_string": "Wed, Aug 24, 2016 11:41 AM"
+                    }
+                }
+            }
+        },
+        {
+            "id": 34,
+            "status": "terkirim",
+            "correspondent": {
+                "id": "55"
+            },
+            "timestamp": {
+                "created": {
+                    "date": "2016-09-01 10:33:21",
+                    "timezone_type": 3,
+                    "timezone": "Asia/Jakarta"
+                },
+                "created_string": "Thu, Sep 1, 2016 10:33 AM",
+                "updated": {
+                    "date": "2016-09-01 10:33:21",
+                    "timezone_type": 3,
+                    "timezone": "Asia/Jakarta"
+                },
+                "updated_string": "Thu, Sep 1, 2016 10:33 AM"
+            },
+            "links": {
+                "self": "http://api.survey.dev/correspondent/55/survey/detail"
+            },
+            "relationships": {
+                "correspondent": {
+                    "user_id": 55,
+                    "name": "Irfan Ansori",
+                    "nip": "198401062014021002",
+                    "role": "Staf",
+                    "telephone_number": "021 75875944",
+                    "handphone_number": "087780754908",
+                    "timestamp": {
+                        "created": {
+                            "date": "2016-08-18 14:22:47",
+                            "timezone_type": 3,
+                            "timezone": "Asia/Jakarta"
+                        },
+                        "created_string": "Thu, Aug 18, 2016 2:22 PM",
+                        "updated": {
+                            "date": "2016-08-18 14:22:47",
+                            "timezone_type": 3,
+                            "timezone": "Asia/Jakarta"
+                        },
+                        "updated_string": "Thu, Aug 18, 2016 2:22 PM"
+                    }
+                }
+            }
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "total": 2,
+            "count": 2,
             "per_page": 10,
             "current_page": 1,
             "total_pages": 1,
