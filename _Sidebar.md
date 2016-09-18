@@ -15,7 +15,7 @@
 * [PUT /survey/{answers number}/approve](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-approve)
 * [PUT /survey/{answers number}/reject](https://github.com/onolinus/ApiSurveyOnline/wiki/PUT-survey-%7Banswers_id%7D-reject)
 
-### Validator Survey Detail : approve, reject, comment
+### Validator Survey List & Detail : approve, reject, comment
 * [GET /validator/survey](https://github.com/onolinus/ApiSurveyOnline/wiki/GET--validator-survey)
 * [GET /correspondent/{correspondent_id}/survey/detail](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-correspondent-%7Bcorrespondent_id%7D-survey-detail)
 * [GET /survey/{answers_id}/{answers number}](https://github.com/onolinus/ApiSurveyOnline/wiki/GET-survey-%7Banswers_id%7D-%7Banswers-number%7D)
