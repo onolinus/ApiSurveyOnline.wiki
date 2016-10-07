@@ -7,6 +7,7 @@ This endpoint to get list of respondents.
 ##GET query
 - page: integer, optional, default value 1
 - include: string, values separated by `,`, available values [`approved_by`,`surveystatus`]
+- filter: string, values['admin','correspondent','validator','guest']
 
 ##Path Routing:
 * admin/correspondent
